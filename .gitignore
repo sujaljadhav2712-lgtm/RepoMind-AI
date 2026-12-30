@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files (never commit real secrets)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+server/.env
+client/.env
+!*.env.example
+
+# Build outputs
+dist/
+build/
+client/dist/
+server/dist/
+
+# Test & coverage
+coverage/
+server/coverage/
+client/coverage/
+.nyc_output/
+
+# Logs
+logs/
+server/logs/
+*.log
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# Backup files
+server/package-lock.backup.json
